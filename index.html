@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مؤسسة فيصل أحمد العتيبي لأنظمة السلامة | Riyadh Fire Safety</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cairo (Arabic) & Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0F172A',
+            crimson: '#DC2626',
+            wa: '#16A34A',
+            surface: '#F8FAFC'
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body.lang-ar {
+      font-family: 'Cairo', sans-serif;
+    }
+    body.lang-en {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-surface text-slate-800 lang-ar antialiased overflow-x-hidden">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur border-b border-slate-800 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand / Logo -->
+        <a href="#top" class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-crimson flex items-center justify-center shrink-0 shadow-lg shadow-crimson/30">
+            <!-- Shield Icon -->
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 5-3.5 8.5-7 9.5C8.5 20.5 5 17 5 12V6l7-3z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c1.5 1.8 2.5 3.1 2.5 4.5a2.5 2.5 0 11-5 0C9.5 11.1 10.5 9.8 12 8z" />
+            </svg>
+          </div>
+          <div class="leading-tight truncate">
+            <div class="font-extrabold text-sm sm:text-base text-white truncate" data-i18n="brandName">مؤسسة فيصل أحمد العتيبي</div>
+            <div class="text-xs text-slate-300 truncate" data-i18n="brandSub">أنظمة السلامة وإطفاء الحريق • الرياض</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-200">
+          <a href="#services" class="hover:text-white transition" data-i18n="navServices">خدماتنا</a>
+          <a href="#why-us" class="hover:text-white transition" data-i18n="navAbout">لماذا نحن</a>
+          <a href="#contact" class="hover:text-white transition" data-i18n="navContact">تواصل معنا</a>
+        </nav>
+
+        <!-- Actions: Language Toggle + CTA -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button
+            id="langToggle"
+            type="button"
+            class="px-3 py-2 rounded-lg border border-slate-600 bg-slate-800 hover:bg-slate-700 text-xs sm:text-sm font-bold text-white transition cursor-pointer"
+            aria-label="Toggle Language"
+          >
+            EN
+          </button>
+          <a
+            href="tel:+966580528130"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-crimson hover:bg-red-700 text-white text-sm font-bold shadow transition"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.68l1.2 3.6a1 1 0 01-.24 1.02l-1.5 1.5a16 16 0 006.51 6.51l1.5-1.5a1 1 0 011.02-.24l3.6 1.2a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z" />
+            </svg>
+            <span dir="ltr">0580528130</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative bg-navy text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-15 pointer-events-none"
+      style="background-image: radial-gradient(circle at 20% 30%, #DC2626 0%, transparent 45%), radial-gradient(circle at 80% 70%, #334155 0%, transparent 50%);">
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-22 lg:py-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-crimson/20 border border-crimson/40 text-red-200 text-xs sm:text-sm font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-crimson animate-pulse"></span>
+          <span data-i18n="heroBadge">خدمات معتمدة للدفاع المدني (سلامة) بالرياض</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-5" data-i18n="heroTitle">
+          حلول متكاملة لإنذار وإطفاء الحريق واعتمادات سلامة في الرياض
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8" data-i18n="heroSub">
+          توريد، تركيب، وصيانة أنظمة السلامة للمحلات، المستودعات، المكاتب، والمباني بأعلى معايير الجودة والسرعة في التنفيذ.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+          <a
+            href="tel:+966580528130"
+            class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-crimson hover:bg-red-700 text-white font-bold text-base shadow-lg shadow-crimson/25 transition"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.68l1.2 3.6a1 1 0 01-.24 1.02l-1.5 1.5a16 16 0 006.51 6.51l1.5-1.5a1 1 0 011.02-.24l3.6 1.2a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z" />
+            </svg>
+            <span data-i18n="btnCall">اتصل الآن (0580528130)</span>
+          </a>
+
+          <a
+            href="https://wa.me/966580528130"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-base shadow-lg shadow-wa/25 transition"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.85 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.2-3.52-8.41zM12.07 21.84a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.69.97.98-3.6-.23-.37a9.87 9.87 0 01-1.51-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.86-9.95 9.86zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+            </svg>
+            <span data-i18n="btnWhatsapp">تواصل عبر واتساب</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid Section -->
+  <section id="services" class="py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-crimson font-bold text-sm uppercase tracking-wider" data-i18n="servicesEyebrow">خدماتنا المتخصصة</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-2 mb-3" data-i18n="servicesTitle">
+          جميع أعمال السلامة وإطفاء الحريق تحت سقف واحد
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base" data-i18n="servicesDesc">
+          نقدم خدمات احترافية متوافقة مع اشتراطات الدفاع المدني السعودي للمنشآت التجارية والصناعية.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service 1 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-crimson/30 transition">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-crimson flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.5 3 5 5.5 5 9a5 5 0 01-10 0c0-3.5 2.5-6 5-9z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-navy mb-2" data-i18n="s1Title">توريد وتركيب أنظمة إنذار وإطفاء الحريق</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="s1Desc">
+            تركيب لوحات الإنذار، كواشف الدخان والحرارة، وأنظمة الإطفاء للمحلات والمستودعات والشركات.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-crimson/30 transition">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-crimson flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M7 8v8m10-8v8M9 12a3 3 0 006 0" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-navy mb-2" data-i18n="s2Title">تنفيذ شبكات HDPE وأنظمة الرش الآلي</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="s2Desc">
+            تمديد شبكات مواسير الإطفاء عالية الكثافة HDPE، غرف المضخات، ورؤوس الرش الآلي للمستودعات.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-crimson/30 transition">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-crimson flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-navy mb-2" data-i18n="s3Title">إصدار شهادة سلامة وتقرير فني معتمد</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="s3Desc">
+            إعداد التقارير الفنية المعتمدة (Technical Report) وإصدار شهادات سلامة وشهادات التركيبات عبر منصة سلامة.
+          </p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-crimson/30 transition">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-crimson flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-navy mb-2" data-i18n="s4Title">عقود صيانة سنوية معتمدة (AMC)</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="s4Desc">
+            زيارات فحص دورية وتقارير صيانة معتمدة لضمان جاهزية أجهزة الإنذار والإطفاء طوال العام.
+          </p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-crimson/30 transition">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-crimson flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 3h4v3h-4zM9 6h6a2 2 0 012 2v11a2 2 0 01-2 2H9a2 2 0 01-2-2V8a2 2 0 012-2zm5 0l3-1" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-navy mb-2" data-i18n="s5Title">تعبئة وصيانة وتوريد طفايات الحريق</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="s5Desc">
+            توريد وتعبئة جميع أنواع الطفايات (بودرة، CO2، 6 كجم، 10 كجم) مع ملصقات الصيانة المعتمدة.
+          </p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-crimson/30 transition">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-crimson flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-bold text-lg text-navy mb-2" data-i18n="s6Title">اعتماد المخططات الهندسية وتسليم الدفاع المدني</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="s6Desc">
+            تصميم واعتماد مخططات السلامة الهندسية ومتابعة إجراءات الاستلام النهائي من الدفاع المدني.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us / Trust Strip -->
+  <section id="why-us" class="bg-navy text-white py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-5">
+          <div class="text-crimson font-extrabold text-2xl mb-1">24/7</div>
+          <h3 class="font-bold text-base mb-1" data-i18n="t1Title">استجابة سريعة بالرياض</h3>
+          <p class="text-slate-300 text-sm" data-i18n="t1Desc">تغطية سريعة لجميع أحياء الرياض للمعاينة والتنفيذ.</p>
+        </div>
+        <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-5">
+          <div class="text-crimson font-extrabold text-2xl mb-1">✓</div>
+          <h3 class="font-bold text-base mb-1" data-i18n="t2Title">مطابق لاشتراطات الدفاع المدني</h3>
+          <p class="text-slate-300 text-sm" data-i18n="t2Desc">تنفيذ وتقارير متوافقة تماماً مع منصة سلامة.</p>
+        </div>
+        <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-5">
+          <div class="text-crimson font-extrabold text-2xl mb-1">B2B</div>
+          <h3 class="font-bold text-base mb-1" data-i18n="t3Title">خبرة تجارية ومستودعات</h3>
+          <p class="text-slate-300 text-sm" data-i18n="t3Desc">خدمة المحلات، المكاتب، المطاعم، والمستودعات الكبيرة.</p>
+        </div>
+        <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-5">
+          <div class="text-crimson font-extrabold text-2xl mb-1">SAR</div>
+          <h3 class="font-bold text-base mb-1" data-i18n="t4Title">أسعار واضحة وتنافسية</h3>
+          <p class="text-slate-300 text-sm" data-i18n="t4Desc">تسعير شفاف بعد المعاينة بدون أي رسوم مخفية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quote Request Section -->
+  <section id="contact" class="py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+        <!-- Contact Info Card -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <span class="text-crimson font-bold text-sm uppercase tracking-wider" data-i18n="contactEyebrow">تواصل معنا</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-2 mb-4" data-i18n="contactTitle">احصل على عرض سعر أو معاينة سريعة</h2>
+          <p class="text-slate-600 text-sm sm:text-base mb-6" data-i18n="contactDesc">
+            لجميع استفسارات أنظمة إنذار وإطفاء الحريق، شهادات سلامة، أو عقود الصيانة السنوية في الرياض.
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-red-50 text-crimson flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold text-navy text-sm" data-i18n="locLabel">الموقع</div>
+                <div class="text-slate-600 text-sm" data-i18n="locVal">الرياض، المملكة العربية السعودية</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-red-50 text-crimson flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold text-navy text-sm" data-i18n="personLabel">مسؤول التواصل</div>
+                <div class="text-slate-600 text-sm" data-i18n="personVal">عبد المنان</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-red-50 text-crimson flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.68l1.2 3.6a1 1 0 01-.24 1.02l-1.5 1.5a16 16 0 006.51 6.51l1.5-1.5a1 1 0 011.02-.24l3.6 1.2a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold text-navy text-sm" data-i18n="phoneLabel">اتصال / واتساب</div>
+                <a href="tel:+966580528130" class="text-crimson font-extrabold text-base hover:underline" dir="ltr">0580528130 (+966580528130)</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-red-50 text-crimson flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold text-navy text-sm" data-i18n="hoursLabel">أوقات العمل</div>
+                <div class="text-slate-600 text-sm" data-i18n="hoursVal">السبت – الخميس: 8:00 صباحاً – 9:00 مساءً</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick WhatsApp Inquiry Form -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <h3 class="text-xl font-extrabold text-navy mb-2" data-i18n="formTitle">أرسل طلبك مباشرة عبر واتساب</h3>
+          <p class="text-slate-500 text-sm mb-5" data-i18n="formSub">املأ البيانات وسنفتح لك رسالة جاهزة للإرسال على واتساب.</p>
+
+          <form id="quoteForm" class="space-y-4">
+            <div>
+              <label for="name" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lblName">الاسم</label>
+              <input id="name" type="text" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-crimson/40 focus:border-crimson" placeholder="مثال: أحمد" />
+            </div>
+
+            <div>
+              <label for="phone" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lblPhone">رقم الجوال</label>
+              <input id="phone" type="tel" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-crimson/40 focus:border-crimson" placeholder="05XXXXXXXX" />
+            </div>
+
+            <div>
+              <label for="service" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lblService">الخدمة المطلوبة</label>
+              <select id="service" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-crimson/40 focus:border-crimson">
+                <option value="Fire Alarm & Fire Fighting Installation" data-i18n="opt1">توريد وتركيب أنظمة إنذار وإطفاء الحريق</option>
+                <option value="HDPE Networks & Automatic Sprinklers" data-i18n="opt2">تنفيذ شبكات HDPE وأنظمة الرش الآلي</option>
+                <option value="Salamah Certificate & Technical Report" data-i18n="opt3">شهادة سلامة / تقرير فني معتمد</option>
+                <option value="Annual Maintenance Contract (AMC)" data-i18n="opt4">عقد صيانة سنوي (AMC)</option>
+                <option value="Fire Extinguisher Refilling" data-i18n="opt5">تعبئة وصيانة طفايات الحريق</option>
+                <option value="Engineering Plans & Civil Defence Handover" data-i18n="opt6">اعتماد مخططات وتسليم الدفاع المدني</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="details" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lblDetails">تفاصيل إضافية (اختياري)</label>
+              <textarea id="details" rows="3" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-crimson/40 focus:border-crimson" placeholder="نوع المنشأة، الحي، أو المساحة..."></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-base shadow transition cursor-pointer"
+            >
+              <span data-i18n="btnSubmit">إرسال الطلب عبر واتساب</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy text-slate-400 py-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
+      <div data-i18n="footerCopy">© 2026 مؤسسة فيصل أحمد العتيبي لأنظمة السلامة - الرياض</div>
+      <div dir="ltr">0580528130</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/966580528130"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp"
+    class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-wa hover:bg-green-700 text-white flex items-center justify-center shadow-xl shadow-green-900/30 transition transform hover:scale-105"
+  >
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.85 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.2-3.52-8.41zM12.07 21.84a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.69.97.98-3.6-.23-.37a9.87 9.87 0 01-1.51-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.86-9.95 9.86zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <script>
+    const translations = {
+      ar: {
+        brandName: 'مؤسسة فيصل أحمد العتيبي',
+        brandSub: 'أنظمة السلامة وإطفاء الحريق • الرياض',
+        navServices: 'خدماتنا',
+        navAbout: 'لماذا نحن',
+        navContact: 'تواصل معنا',
+        heroBadge: 'خدمات معتمدة للدفاع المدني (سلامة) بالرياض',
+        heroTitle: 'حلول متكاملة لإنذار وإطفاء الحريق واعتمادات سلامة في الرياض',
+        heroSub: 'توريد، تركيب، وصيانة أنظمة السلامة للمحلات، المستودعات، المكاتب، والمباني بأعلى معايير الجودة والسرعة في التنفيذ.',
+        btnCall: 'اتصل الآن (0580528130)',
+        btnWhatsapp: 'تواصل عبر واتساب',
+        servicesEyebrow: 'خدماتنا المتخصصة',
+        servicesTitle: 'جميع أعمال السلامة وإطفاء الحريق تحت سقف واحد',
+        servicesDesc: 'نقدم خدمات احترافية متوافقة مع اشتراطات الدفاع المدني السعودي للمنشآت التجارية والصناعية.',
+        s1Title: 'توريد وتركيب أنظمة إنذار وإطفاء الحريق',
+        s1Desc: 'تركيب لوحات الإنذار، كواشف الدخان والحرارة، وأنظمة الإطفاء للمحلات والمستودعات والشركات.',
+        s2Title: 'تنفيذ شبكات HDPE وأنظمة الرش الآلي',
+        s2Desc: 'تمديد شبكات مواسير الإطفاء عالية الكثافة HDPE، غرف المضخات، ورؤوس الرش الآلي للمستودعات.',
+        s3Title: 'إصدار شهادة سلامة وتقرير فني معتمد',
+        s3Desc: 'إعداد التقارير الفنية المعتمدة (Technical Report) وإصدار شهادات سلامة وشهادات التركيبات عبر منصة سلامة.',
+        s4Title: 'عقود صيانة سنوية معتمدة (AMC)',
+        s4Desc: 'زيارات فحص دورية وتقارير صيانة معتمدة لضمان جاهزية أجهزة الإنذار والإطفاء طوال العام.',
+        s5Title: 'تعبئة وصيانة وتوريد طفايات الحريق',
+        s5Desc: 'توريد وتعبئة جميع أنواع الطفايات (بودرة، CO2، 6 كجم، 10 كجم) مع ملصقات الصيانة المعتمدة.',
+        s6Title: 'اعتماد المخططات الهندسية وتسليم الدفاع المدني',
+        s6Desc: 'تصميم واعتماد مخططات السلامة الهندسية ومتابعة إجراءات الاستلام النهائي من الدفاع المدني.',
+        t1Title: 'استجابة سريعة بالرياض',
+        t1Desc: 'تغطية سريعة لجميع أحياء الرياض للمعاينة والتنفيذ.',
+        t2Title: 'مطابق لاشتراطات الدفاع المدني',
+        t2Desc: 'تنفيذ وتقارير متوافقة تماماً مع منصة سلامة.',
+        t3Title: 'خبرة تجارية ومستودعات',
+        t3Desc: 'خدمة المحلات، المكاتب، المطاعم، والمستودعات الكبيرة.',
+        t4Title: 'أسعار واضحة وتنافسية',
+        t4Desc: 'تسعير شفاف بعد المعاينة بدون أي رسوم مخفية.',
+        contactEyebrow: 'تواصل معنا',
+        contactTitle: 'احصل على عرض سعر أو معاينة سريعة',
+        contactDesc: 'لجميع استفسارات أنظمة إنذار وإطفاء الحريق، شهادات سلامة، أو عقود الصيانة السنوية في الرياض.',
+        locLabel: 'الموقع',
+        locVal: 'الرياض، المملكة العربية السعودية',
+        personLabel: 'مسؤول التواصل',
+        personVal: 'عبد المنان',
+        phoneLabel: 'اتصال / واتساب',
+        hoursLabel: 'أوقات العمل',
+        hoursVal: 'السبت – الخميس: 8:00 صباحاً – 9:00 مساءً',
+        formTitle: 'أرسل طلبك مباشرة عبر واتساب',
+        formSub: 'املأ البيانات وسنفتح لك رسالة جاهزة للإرسال على واتساب.',
+        lblName: 'الاسم',
+        lblPhone: 'رقم الجوال',
+        lblService: 'الخدمة المطلوبة',
+        lblDetails: 'تفاصيل إضافية (اختياري)',
+        opt1: 'توريد وتركيب أنظمة إنذار وإطفاء الحريق',
+        opt2: 'تنفيذ شبكات HDPE وأنظمة الرش الآلي',
+        opt3: 'شهادة سلامة / تقرير فني معتمد',
+        opt4: 'عقد صيانة سنوي (AMC)',
+        opt5: 'تعبئة وصيانة طفايات الحريق',
+        opt6: 'اعتماد مخططات وتسليم الدفاع المدني',
+        btnSubmit: 'إرسال الطلب عبر واتساب',
+        footerCopy: '© 2026 مؤسسة فيصل أحمد العتيبي لأنظمة السلامة - الرياض'
+      },
+      en: {
+        brandName: 'Faisal Ahmed Al-Otaibi Est.',
+        brandSub: 'Fire Fighting & Fire Alarm Services • Riyadh',
+        navServices: 'Services',
+        navAbout: 'Why Us',
+        navContact: 'Contact',
+        heroBadge: 'Civil Defence (Salamah) Compliant Services in Riyadh',
+        heroTitle: 'Complete Fire Fighting, Fire Alarm & Salamah Services in Riyadh',
+        heroSub: 'Supply, installation, and maintenance of fire safety systems for shops, warehouses, offices, and buildings across Riyadh.',
+        btnCall: 'Call Now (0580528130)',
+        btnWhatsapp: 'WhatsApp Us',
+        servicesEyebrow: 'Our Services',
+        servicesTitle: 'All Fire Safety & Contracting Solutions Under One Roof',
+        servicesDesc: 'Professional services aligned with Saudi Civil Defence regulations for commercial and industrial facilities.',
+        s1Title: 'Fire Alarm & Fire Fighting Installation',
+        s1Desc: 'Installation of alarm panels, smoke/heat detectors, and firefighting systems for shops, warehouses, and companies.',
+        s2Title: 'HDPE Networks & Automatic Sprinklers',
+        s2Desc: 'Execution of HDPE underground fire networks, pump rooms, and automatic sprinkler systems.',
+        s3Title: 'Salamah Certificate & Technical Report',
+        s3Desc: 'Issuance of certified Technical Reports, Salamah certificates, and installation certificates.',
+        s4Title: 'Annual Maintenance Contracts (AMC)',
+        s4Desc: 'Scheduled inspection visits and certified maintenance reports to keep your safety systems ready year-round.',
+        s5Title: 'Fire Extinguisher Refilling & Supply',
+        s5Desc: 'Supply and refilling of Dry Powder & CO2 fire extinguishers (6kg, 10kg) with approved service tags.',
+        s6Title: 'Engineering Plans & Civil Defence Handover',
+        s6Desc: 'Safety plan design, approval, and full Civil Defence final handover coordination.',
+        t1Title: 'Fast Response in Riyadh',
+        t1Desc: 'Quick coverage across all Riyadh districts for site visits and execution.',
+        t2Title: 'Civil Defence Compliant',
+        t2Desc: 'Workmanship and reporting aligned with Salamah portal requirements.',
+        t3Title: 'Commercial & Warehouse Expertise',
+        t3Desc: 'Trusted solutions for shops, offices, restaurants, and large warehouses.',
+        t4Title: 'Transparent Pricing',
+        t4Desc: 'Clear, competitive quotations after site assessment with no hidden fees.',
+        contactEyebrow: 'Contact Us',
+        contactTitle: 'Request a Quote or Quick Site Visit',
+        contactDesc: 'For all fire alarm, firefighting, Salamah certificate, and AMC inquiries in Riyadh.',
+        locLabel: 'Location',
+        locVal: 'Riyadh, Saudi Arabia',
+        personLabel: 'Contact Person',
+        personVal: 'Abdul Mannan',
+        phoneLabel: 'Call / WhatsApp',
+        hoursLabel: 'Working Hours',
+        hoursVal: 'Saturday – Thursday: 8:00 AM – 9:00 PM',
+        formTitle: 'Send Your Inquiry via WhatsApp',
+        formSub: 'Fill in the details to open a pre-filled WhatsApp message instantly.',
+        lblName: 'Full Name',
+        lblPhone: 'Mobile Number',
+        lblService: 'Required Service',
+        lblDetails: 'Additional Details (Optional)',
+        opt1: 'Fire Alarm & Fire Fighting Installation',
+        opt2: 'HDPE Networks & Automatic Sprinklers',
+        opt3: 'Salamah Certificate & Technical Report',
+        opt4: 'Annual Maintenance Contract (AMC)',
+        opt5: 'Fire Extinguisher Refilling & Supply',
+        opt6: 'Engineering Plans & Civil Defence Handover',
+        btnSubmit: 'Send via WhatsApp',
+        footerCopy: '© 2026 Faisal Ahmed Al-Otaibi Est. — Fire Safety Riyadh'
+      }
+    };
+
+    let currentLang = 'ar';
+    const toggleBtn = document.getElementById('langToggle');
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const htmlEl = document.documentElement;
+      htmlEl.lang = lang;
+      htmlEl.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.body.classList.toggle('lang-ar', lang === 'ar');
+      document.body.classList.toggle('lang-en', lang === 'en');
+      toggleBtn.textContent = lang === 'ar' ? 'EN' : 'AR';
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
+    });
+
+    document.getElementById('quoteForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const serviceSelect = document.getElementById('service');
+      const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+      const details = document.getElementById('details').value.trim();
+
+      const msg = currentLang === 'ar'
+        ? `السلام عليكم، أرغب في الاستفسار عن:\nالاسم: ${name}\nالجوال: ${phone}\nالخدمة: ${serviceText}${details ? `\nتفاصيل إضافية: ${details}` : ''}`
+        : `Hello, I would like to request a quote:\nName: ${name}\nPhone: ${phone}\nService: ${serviceText}${details ? `\nDetails: ${details}` : ''}`;
+
+      const url = `https://wa.me/966580528130?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
